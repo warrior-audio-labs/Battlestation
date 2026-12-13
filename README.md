@@ -57,6 +57,9 @@ line in `plugins.txt` plus a new bundle tag.
 | `Distortion` | [warrior-audio-labs/Distortion](https://github.com/warrior-audio-labs/Distortion) | Polyphonic distortion: tanh/hard/foldback curves, tone, asymmetry, bit crush |
 | `SampleRateReducer` | [warrior-audio-labs/SampleRateReducer](https://github.com/warrior-audio-labs/SampleRateReducer) | Sample-rate reduction: sample/average hold, bit crush, smoothing |
 | `Quant8` | [warrior-audio-labs/Quant8](https://github.com/warrior-audio-labs/Quant8) | Eight-channel polyphonic quantizer: 28 scales, Scala files, Colundi, voice split |
+| `ClockStep` | [warrior-audio-labs/ClockStep](https://github.com/warrior-audio-labs/ClockStep) | Clock divider/multiplier: 8 channels, per-channel swing, BPM readout |
+| `EasyCords` | [warrior-audio-labs/EasyCords](https://github.com/warrior-audio-labs/EasyCords) | Chord generator: 27 chord types, inversions, detune spread, MIDI learn |
+| `SampleJockey` | [warrior-audio-labs/SampleJockey](https://github.com/warrior-audio-labs/SampleJockey) | 16-slot sample player: crossfader groups, per-slot effects chains |
 
 ## For VoiceOver reviewers
 

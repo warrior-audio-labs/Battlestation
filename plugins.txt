@@ -5,3 +5,6 @@
 Distortion
 SampleRateReducer
 Quant8
+ClockStep
+EasyCords
+SampleJockey
