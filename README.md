@@ -63,6 +63,7 @@ line in `plugins.txt` plus a new bundle tag.
 | `SuperColour` | [warrior-audio-labs/SuperColour](https://github.com/warrior-audio-labs/SuperColour) | Four-voice supersaw oscillator: saw-square morph, hard sync, spread, stereo out |
 | `TropicStep` | [warrior-audio-labs/TropicStep](https://github.com/warrior-audio-labs/TropicStep) | 8-part rhythm sequencer: pattern banks, variation, probability, focused step editing |
 | `TropicRaine` | [warrior-audio-labs/TropicRaine](https://github.com/warrior-audio-labs/TropicRaine) | 1-voice melody sequencer: scales, transpose, conditions, focused step editing |
+| `UltraTropic` | [warrior-audio-labs/UltraTropic](https://github.com/warrior-audio-labs/UltraTropic) | Generative arpeggiator: stored/live engines, 8 shapes and characters, chord mode |
 
 ## For VoiceOver reviewers
 
