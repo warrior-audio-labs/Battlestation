@@ -56,6 +56,7 @@ line in `plugins.txt` plus a new bundle tag.
 |---|---|---|
 | `Distortion` | [warrior-audio-labs/Distortion](https://github.com/warrior-audio-labs/Distortion) | Polyphonic distortion: tanh/hard/foldback curves, tone, asymmetry, bit crush |
 | `SampleRateReducer` | [warrior-audio-labs/SampleRateReducer](https://github.com/warrior-audio-labs/SampleRateReducer) | Sample-rate reduction: sample/average hold, bit crush, smoothing |
+| `Quant8` | [warrior-audio-labs/Quant8](https://github.com/warrior-audio-labs/Quant8) | Eight-channel polyphonic quantizer: 28 scales, Scala files, Colundi, voice split |
 
 ## For VoiceOver reviewers
 

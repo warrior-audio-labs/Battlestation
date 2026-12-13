@@ -4,3 +4,4 @@
 # README.md is bundled beside the package as the user-facing readme.
 Distortion
 SampleRateReducer
+Quant8
