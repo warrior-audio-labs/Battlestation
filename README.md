@@ -94,6 +94,13 @@ screen-reader users: tab-order walkthroughs, spoken values for every control,
 and CV behaviour. Start with the README in the plugin folder you are about to
 patch.
 
+## Companion tool: Rack Scanner
+
+The audit tool used to check every plugin in this bundle for RackAccess
+compatibility is published separately (different licence and audience) at
+[warrior-audio-labs/RackScanner](https://github.com/warrior-audio-labs/RackScanner).
+Plugin developers can run it on their own modules.
+
 ## Licence
 
 Every plugin in the bundle is free software under the GNU General Public
