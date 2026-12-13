@@ -1,10 +1,13 @@
 # Battlestation
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what Battlestation is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
+About this project:
 
-_Placeholder — bundle description to be supplied by the owner._
+This is battle station by Warrior Audio Labs. Battle station  is a combined set of plugins for the VCV rack Software modular synthesizer  environment.   Each of these plugins is completely accessible and compatible with the rack access solution. Rack access is a  accessibility solution that makes VCV Rack accessible to blind and visually impaired users who are using screen readers.  Each of these plugins and their README's has been completely vibe coded with AI, apart from the description part of the README's and this description, which I have written myself. Some of these plugins were vibe coded because they served a need, i. e., a particular kind of module I wanted to use or needed to use for my setup was not accessible to me. Some of them I vibe coded because I thought the concepts and ideas would be cool to use. If you are a developer, feel free to contribute to this project if you are so inclined. A note regarding development: please read the document designing for rack access before you begin your development process, There is a tool called Rack Access, which Warrior Audio Labs has also released. It enables you to Audit the VCV modules you may be making for accessibility, and it makes recommendations as to how they can be made more accessible and compatible with the Rack Access Accessibility solution.
+
+
+Download Instructions for users:
+
+If you are a user wanting to download the suite of plugins, downloads can be found under the Releases section. Every individual operating system has its own zip folder containing all of the plugins and their associated README's.
 
 Battlestation is the Warrior Audio Labs bundle: every plugin in one download,
 one folder per plugin, each folder holding that platform’s `.vcvplugin`
