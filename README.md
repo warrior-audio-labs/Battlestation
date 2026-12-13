@@ -86,6 +86,20 @@ line in `plugins.txt` plus a new bundle tag.
 | `SGS312` | [warrior-audio-labs/SGS312](https://github.com/warrior-audio-labs/SGS312) | Spectral processor |
 | `SGS313` | [warrior-audio-labs/SGS313](https://github.com/warrior-audio-labs/SGS313) | Combined Music Easel voice |
 | `SGS314` | [warrior-audio-labs/SGS314](https://github.com/warrior-audio-labs/SGS314) | Standalone spring reverb |
+| `LibrarianLegend` | [warrior-audio-labs/LibrarianLegend](https://github.com/warrior-audio-labs/LibrarianLegend) | Multi-track recorder: arm/count-in, timed auto-stop, auto-start on signal, MIDI learn |
+| `ConFlyp` | [warrior-audio-labs/ConFlyp](https://github.com/warrior-audio-labs/ConFlyp) | MIDI context switching: 16 contexts x 4 mappings x 92 assignments, staged learn |
+| `Crossfire` | [warrior-audio-labs/Crossfire](https://github.com/warrior-audio-labs/Crossfire) | DJ crossfader mixer (8ch + expander): FX slots, master stage, poly recording out |
+| `DigiDreamDrums` | [warrior-audio-labs/DigiDreamDrums](https://github.com/warrior-audio-labs/DigiDreamDrums) | Digital percussion synth: 6 parts x 2 layers, waveguide resonator, saturation/compression |
+| `FutureDrums` | [warrior-audio-labs/FutureDrums](https://github.com/warrior-audio-labs/FutureDrums) | 8-voice drum synth: 8 selectable algorithms per voice, assignable CV, master stage |
+| `SessionMod` | [warrior-audio-labs/SessionMod](https://github.com/warrior-audio-labs/SessionMod) | Session-view modulation launcher: 64 scenes, follow actions, 8 assignable outputs |
+| `ColliderSynth` | [warrior-audio-labs/ColliderSynth](https://github.com/warrior-audio-labs/ColliderSynth) | Ambika-style hybrid polysynth: 6 voices, dual oscillators, modelled ladder filters, mod matrix |
+| `fd16` | [warrior-audio-labs/fd16](https://github.com/warrior-audio-labs/fd16) | 16-channel stereo mixer (+expander to 32): sends/returns, groups, master protection |
+| `map23` | [warrior-audio-labs/map23](https://github.com/warrior-audio-labs/map23) | MIDI mapping module: 92 slots, learn-then-confirm, CC/Note/Bend/14-bit/NRPN |
+| `TrackerSeq` | [warrior-audio-labs/TrackerSeq](https://github.com/warrior-audio-labs/TrackerSeq) | Tracker sequencer: 16 patterns x 4 tracks x 64 steps, focused-cell editing |
+| `Warrmmie` | [warrior-audio-labs/Warrmmie](https://github.com/warrior-audio-labs/Warrmmie) | Stereo saturation/compressor output stage: three parallel paths, shared controls |
+| `EffectsMission` | [warrior-audio-labs/EffectsMission](https://github.com/warrior-audio-labs/EffectsMission) | Multi-effects (3 slots, 18 types) plus 18 single-effect modules, full CV |
+| `Quadwave` | [warrior-audio-labs/Quadwave](https://github.com/warrior-audio-labs/Quadwave) | Quad wavetable oscillator: 4 oscillators, morph/unison/chord, preset morph (tables not bundled) |
+| `BlueStar600` | [warrior-audio-labs/BlueStar600](https://github.com/warrior-audio-labs/BlueStar600) | Full synth voice: dual oscillators, 5089 ladder filter, dual ADSRs, mod matrix, MIDI/CV |
 
 ## For VoiceOver reviewers
 

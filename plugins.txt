@@ -34,3 +34,17 @@ SGS311
 SGS312
 SGS313
 SGS314
+LibrarianLegend
+ConFlyp
+Crossfire
+DigiDreamDrums
+FutureDrums
+SessionMod
+ColliderSynth
+fd16
+map23
+TrackerSeq
+Warrmmie
+EffectsMission
+Quadwave
+BlueStar600
