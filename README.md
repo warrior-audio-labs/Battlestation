@@ -68,6 +68,24 @@ line in `plugins.txt` plus a new bundle tag.
 | `MelodySampler` | [warrior-audio-labs/MelodySampler](https://github.com/warrior-audio-labs/MelodySampler) | 8-slot polyphonic melodic sampler: pitch tracking, ADSR, loop slices, polyphony |
 | `BreakMangler` | [warrior-audio-labs/BreakMangler](https://github.com/warrior-audio-labs/BreakMangler) | 8-slot break slicer: slice modes, pattern banks, focused step editor, recording |
 | `TriVoiceDrums` | [warrior-audio-labs/TriVoiceDrums](https://github.com/warrior-audio-labs/TriVoiceDrums) | Three-part drum synthesis: drum, snare, FM hat, master saturation/compression |
+| `Comp8` | [warrior-audio-labs/Comp8](https://github.com/warrior-audio-labs/Comp8) | Eight-part tape compressor bank: stereo master bus, focused part editor, poly routing |
+| `DSQ` | [warrior-audio-labs/DSQ](https://github.com/warrior-audio-labs/DSQ) | Generative drum sequencer: 64 steps, rhythm modes, transform system with undo |
+| `MSQ` | [warrior-audio-labs/MSQ](https://github.com/warrior-audio-labs/MSQ) | Generative melody sequencer: root/scale/octave range, transform system incl. Glissando/Arpeggio |
+| `SGS300` | [warrior-audio-labs/SGS300](https://github.com/warrior-audio-labs/SGS300) | Wavetable complex oscillator |
+| `SGS301` | [warrior-audio-labs/SGS301](https://github.com/warrior-audio-labs/SGS301) | Analog complex oscillator |
+| `SGS302` | [warrior-audio-labs/SGS302](https://github.com/warrior-audio-labs/SGS302) | Quad function generator |
+| `SGS303` | [warrior-audio-labs/SGS303](https://github.com/warrior-audio-labs/SGS303) | Dual arbitrary function generator / sequencer |
+| `SGS304` | [warrior-audio-labs/SGS304](https://github.com/warrior-audio-labs/SGS304) | Quad sequential voltage source |
+| `SGS305` | [warrior-audio-labs/SGS305](https://github.com/warrior-audio-labs/SGS305) | Source of uncertainty |
+| `SGS306` | [warrior-audio-labs/SGS306](https://github.com/warrior-audio-labs/SGS306) | Uncertainty source and dual filter |
+| `SGS307` | [warrior-audio-labs/SGS307](https://github.com/warrior-audio-labs/SGS307) | Quad control voltage processor |
+| `SGS308` | [warrior-audio-labs/SGS308](https://github.com/warrior-audio-labs/SGS308) | Triple envelope tracker and preamplifier |
+| `SGS309` | [warrior-audio-labs/SGS309](https://github.com/warrior-audio-labs/SGS309) | Frequency shifter and balanced modulator |
+| `SGS310` | [warrior-audio-labs/SGS310](https://github.com/warrior-audio-labs/SGS310) | Quad dynamics manager (lowpass gates) |
+| `SGS311` | [warrior-audio-labs/SGS311](https://github.com/warrior-audio-labs/SGS311) | Triple morphing filter |
+| `SGS312` | [warrior-audio-labs/SGS312](https://github.com/warrior-audio-labs/SGS312) | Spectral processor |
+| `SGS313` | [warrior-audio-labs/SGS313](https://github.com/warrior-audio-labs/SGS313) | Combined Music Easel voice |
+| `SGS314` | [warrior-audio-labs/SGS314](https://github.com/warrior-audio-labs/SGS314) | Standalone spring reverb |
 
 ## For VoiceOver reviewers
 
