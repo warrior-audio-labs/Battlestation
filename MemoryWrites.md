@@ -1,0 +1,5 @@
+# Battlestation MemoryWrites
+
+- CREATED/PUBLISHED 2026-12-13: public repo warrior-audio-labs/Battlestation; bundle script scripts/build-bundle.sh assembles per-platform zips (folder per plugin with .vcvplugin + README.md from main) from each plugins.txt repo's latest release, plus individual .vcvplugin assets at release root. v1.0.0 release published via tag workflow with 12 assets verified (4 zips + Distortion x4 + SampleRateReducer x4). Pilots: Distortion, SampleRateReducer (both v2.0.0 releases live with mac-arm64/mac-x64/win-x64/lin-x64 packages, CI-verified compile; runtime Win/Linux pending testers).
+- Owner description text for Battlestation README still placeholder (owner to type). SRR README in v1.0.0 bundle still has placeholder description (owner text pending; next bundle version will refresh).
+- Rollout: port remaining plugins in batches (each own repo+release), append repo name to plugins.txt, cut new bundle version. Excluded forever from GitHub: Atomic Redux + Save Rack Access (local-only, owner decision).
