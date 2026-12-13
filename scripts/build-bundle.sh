@@ -31,6 +31,16 @@ if ! command -v zip >/dev/null 2>&1; then
   echo "error: zip is required" >&2; exit 1
 fi
 
+# Authenticate GitHub API calls when a token is available (Actions sets
+# GITHUB_TOKEN); unauthenticated api.github.com limits are quickly hit.
+gh_curl() {
+  if [ -n "${GITHUB_TOKEN:-}" ]; then
+    curl -H "Authorization: Bearer $GITHUB_TOKEN" "$@"
+  else
+    curl "$@"
+  fi
+}
+
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 mkdir -p "$OUT_DIR"
@@ -50,7 +60,7 @@ fi
 
 for plugin in $PLUGINS; do
   echo "== $plugin =="
-  rel_json="$(curl -fsSL "https://api.github.com/repos/$ORG/$plugin/releases/latest")"
+  rel_json="$(gh_curl -fsSL "https://api.github.com/repos/$ORG/$plugin/releases/latest")"
   # User-facing readme from the repo's main branch.
   for platform in $PLATFORMS; do
     dest="$WORK/$platform/$plugin"

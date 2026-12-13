@@ -22,6 +22,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Assemble bundle
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           version="${GITHUB_REF_NAME#v}"
           ./scripts/build-bundle.sh "$version" dist-bundle
