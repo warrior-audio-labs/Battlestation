@@ -62,6 +62,7 @@ line in `plugins.txt` plus a new bundle tag.
 | `SampleJockey` | [warrior-audio-labs/SampleJockey](https://github.com/warrior-audio-labs/SampleJockey) | 16-slot sample player: crossfader groups, per-slot effects chains |
 | `SuperColour` | [warrior-audio-labs/SuperColour](https://github.com/warrior-audio-labs/SuperColour) | Four-voice supersaw oscillator: saw-square morph, hard sync, spread, stereo out |
 | `TropicStep` | [warrior-audio-labs/TropicStep](https://github.com/warrior-audio-labs/TropicStep) | 8-part rhythm sequencer: pattern banks, variation, probability, focused step editing |
+| `TropicRaine` | [warrior-audio-labs/TropicRaine](https://github.com/warrior-audio-labs/TropicRaine) | 1-voice melody sequencer: scales, transpose, conditions, focused step editing |
 
 ## For VoiceOver reviewers
 
