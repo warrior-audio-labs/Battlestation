@@ -61,6 +61,7 @@ line in `plugins.txt` plus a new bundle tag.
 | `EasyCords` | [warrior-audio-labs/EasyCords](https://github.com/warrior-audio-labs/EasyCords) | Chord generator: 27 chord types, inversions, detune spread, MIDI learn |
 | `SampleJockey` | [warrior-audio-labs/SampleJockey](https://github.com/warrior-audio-labs/SampleJockey) | 16-slot sample player: crossfader groups, per-slot effects chains |
 | `SuperColour` | [warrior-audio-labs/SuperColour](https://github.com/warrior-audio-labs/SuperColour) | Four-voice supersaw oscillator: saw-square morph, hard sync, spread, stereo out |
+| `TropicStep` | [warrior-audio-labs/TropicStep](https://github.com/warrior-audio-labs/TropicStep) | 8-part rhythm sequencer: pattern banks, variation, probability, focused step editing |
 
 ## For VoiceOver reviewers
 
