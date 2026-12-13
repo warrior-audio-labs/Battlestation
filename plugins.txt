@@ -1,0 +1,6 @@
+# Battlestation bundle contents: one repository name per line.
+# Each entry is a public repo under warrior-audio-labs whose latest release
+# provides the four platform .vcvplugin packages, and whose main-branch
+# README.md is bundled beside the package as the user-facing readme.
+Distortion
+SampleRateReducer

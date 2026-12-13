@@ -1,0 +1,4 @@
+# Assembled bundles and staging (never committed)
+dist-bundle/
+*.zip
+.DS_Store

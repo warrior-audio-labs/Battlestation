@@ -1,0 +1,34 @@
+name: Build and publish Battlestation bundle
+
+on:
+  push:
+    tags: ["v*"]
+
+defaults:
+  run:
+    shell: bash
+
+permissions:
+  contents: read
+
+jobs:
+  bundle:
+    name: Assemble bundle zips
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble bundle
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          ./scripts/build-bundle.sh "$version" dist-bundle
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist-bundle/*.zip
+            dist-bundle/*.vcvplugin
+          generate_release_notes: true
