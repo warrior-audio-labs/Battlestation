@@ -61,11 +61,12 @@ fi
 for plugin in $PLUGINS; do
   echo "== $plugin =="
   rel_json="$(gh_curl -fsSL "https://api.github.com/repos/$ORG/$plugin/releases/latest")"
-  # User-facing readme from the repo's main branch.
+  # User-facing readme from the repo's default branch (main or master).
+  branch="$(gh_curl -fsSL "https://api.github.com/repos/$ORG/$plugin" | jq -r '.default_branch // "main"')"
   for platform in $PLATFORMS; do
     dest="$WORK/$platform/$plugin"
     mkdir -p "$dest"
-    curl -fsSL "https://raw.githubusercontent.com/$ORG/$plugin/main/README.md" -o "$dest/README.md"
+    curl -fsSL "https://raw.githubusercontent.com/$ORG/$plugin/$branch/README.md" -o "$dest/README.md"
   done
   assets="$(printf '%s' "$rel_json" | jq -r '.assets[] | "\(.name) \(.browser_download_url)"')"
   if [ -z "$assets" ]; then
