@@ -64,6 +64,10 @@ line in `plugins.txt` plus a new bundle tag.
 | `TropicStep` | [warrior-audio-labs/TropicStep](https://github.com/warrior-audio-labs/TropicStep) | 8-part rhythm sequencer: pattern banks, variation, probability, focused step editing |
 | `TropicRaine` | [warrior-audio-labs/TropicRaine](https://github.com/warrior-audio-labs/TropicRaine) | 1-voice melody sequencer: scales, transpose, conditions, focused step editing |
 | `UltraTropic` | [warrior-audio-labs/UltraTropic](https://github.com/warrior-audio-labs/UltraTropic) | Generative arpeggiator: stored/live engines, 8 shapes and characters, chord mode |
+| `DrumSampler` | [warrior-audio-labs/DrumSampler](https://github.com/warrior-audio-labs/DrumSampler) | 8-slot drum sampler: per-slot pitch/CV, loop/choke, time stretch, stereo mix |
+| `MelodySampler` | [warrior-audio-labs/MelodySampler](https://github.com/warrior-audio-labs/MelodySampler) | 8-slot polyphonic melodic sampler: pitch tracking, ADSR, loop slices, polyphony |
+| `BreakMangler` | [warrior-audio-labs/BreakMangler](https://github.com/warrior-audio-labs/BreakMangler) | 8-slot break slicer: slice modes, pattern banks, focused step editor, recording |
+| `TriVoiceDrums` | [warrior-audio-labs/TriVoiceDrums](https://github.com/warrior-audio-labs/TriVoiceDrums) | Three-part drum synthesis: drum, snare, FM hat, master saturation/compression |
 
 ## For VoiceOver reviewers
 

@@ -12,3 +12,7 @@ SuperColour
 TropicStep
 TropicRaine
 UltraTropic
+DrumSampler
+MelodySampler
+BreakMangler
+TriVoiceDrums
