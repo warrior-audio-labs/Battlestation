@@ -60,6 +60,7 @@ line in `plugins.txt` plus a new bundle tag.
 | `ClockStep` | [warrior-audio-labs/ClockStep](https://github.com/warrior-audio-labs/ClockStep) | Clock divider/multiplier: 8 channels, per-channel swing, BPM readout |
 | `EasyCords` | [warrior-audio-labs/EasyCords](https://github.com/warrior-audio-labs/EasyCords) | Chord generator: 27 chord types, inversions, detune spread, MIDI learn |
 | `SampleJockey` | [warrior-audio-labs/SampleJockey](https://github.com/warrior-audio-labs/SampleJockey) | 16-slot sample player: crossfader groups, per-slot effects chains |
+| `SuperColour` | [warrior-audio-labs/SuperColour](https://github.com/warrior-audio-labs/SuperColour) | Four-voice supersaw oscillator: saw-square morph, hard sync, spread, stereo out |
 
 ## For VoiceOver reviewers
 
