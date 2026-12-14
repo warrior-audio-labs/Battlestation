@@ -54,3 +54,4 @@ QuadADSR
 QuadLFO
 QuadFunctionGenerator
 QuadVCO
+CovertAsset
