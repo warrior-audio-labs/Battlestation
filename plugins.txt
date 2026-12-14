@@ -50,3 +50,7 @@ Quadwave
 BlueStar600
 Switch8
 Tornado
+QuadADSR
+QuadLFO
+QuadFunctionGenerator
+QuadVCO
