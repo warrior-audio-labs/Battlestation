@@ -101,6 +101,7 @@ line in `plugins.txt` plus a new bundle tag.
 | `Quadwave` | [warrior-audio-labs/Quadwave](https://github.com/warrior-audio-labs/Quadwave) | Quad wavetable oscillator: 4 oscillators, morph/unison/chord, preset morph (tables not bundled) |
 | `BlueStar600` | [warrior-audio-labs/BlueStar600](https://github.com/warrior-audio-labs/BlueStar600) | Full synth voice: dual oscillators, 5089 ladder filter, dual ADSRs, mod matrix, MIDI/CV |
 | `Switch8` | [warrior-audio-labs/Switch8](https://github.com/warrior-audio-labs/Switch8) | Mono eight-way selector switch: sources/modulation, CV select, trigger advance, mute |
+| `Tornado` | [warrior-audio-labs/Tornado](https://github.com/warrior-audio-labs/Tornado) | Stereo filter tracker: morphing multimode filters, 16 FX programs, 64-step sequencer, CV play |
 
 ## For VoiceOver reviewers
 
