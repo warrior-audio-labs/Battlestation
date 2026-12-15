@@ -58,3 +58,6 @@ CovertAsset
 AmazerQuad
 AmazerQuadFX
 FutureLights
+ChipDreamSynth
+ChipDreamGroove
+ChipDreamSeq
