@@ -66,3 +66,4 @@ TropicTransformM
 TropicLoop
 WarriorAudioSamplers
 MantraRack
+SessionSwitch
