@@ -103,6 +103,25 @@ line in `plugins.txt` plus a new bundle tag.
 | `Switch8` | [warrior-audio-labs/Switch8](https://github.com/warrior-audio-labs/Switch8) | Mono eight-way selector switch: sources/modulation, CV select, trigger advance, mute |
 | `Tornado` | [warrior-audio-labs/Tornado](https://github.com/warrior-audio-labs/Tornado) | Stereo filter tracker: morphing multimode filters, 16 FX programs, 64-step sequencer, CV play |
 
+| `QuadADSR` | [warrior-audio-labs/QuadADSR](https://github.com/warrior-audio-labs/QuadADSR) | Accessible four-channel ADSR envelope generator with per-stage CV control, attenuators and loop, for RackAccess. |
+| `QuadLFO` | [warrior-audio-labs/QuadLFO](https://github.com/warrior-audio-labs/QuadLFO) | Accessible four-channel LFO with free and clock-synced rates, six waveforms, phase offset and bipolar/unipolar outputs for RackAccess. |
+| `QuadFunctionGenerator` | [warrior-audio-labs/QuadFunctionGenerator](https://github.com/warrior-audio-labs/QuadFunctionGenerator) | Accessible four-channel function generator with AD, AHR, Cycle and Bipolar LFO modes, shaped Rise/Fall stages with CV, and End-of-Cycle outputs for RackAccess. |
+| `QuadVCO` | [warrior-audio-labs/QuadVCO](https://github.com/warrior-audio-labs/QuadVCO) | Accessible four-oscillator VCO with per-oscillator waveform, tuning, FM, sync and pulse width, unison spread, and individual plus mix outputs for RackAccess. |
+| `CovertAsset` | [warrior-audio-labs/CovertAsset](https://github.com/warrior-audio-labs/CovertAsset) | Accessible panel-only utility that copies parameter values between modules in the rack (clone, match by name, or single parameter), with undo history and spoken status, for RackAccess. |
+| `AmazerQuad` | [warrior-audio-labs/AmazerQuad](https://github.com/warrior-audio-labs/AmazerQuad) | Accessible four-voice analog-style synthesizer with morphing oscillators, sub-oscillators, dual filters, overdrive, and deep per-voice modulation for RackAccess. |
+| `AmazerQuadFX` | [warrior-audio-labs/AmazerQuadFX](https://github.com/warrior-audio-labs/AmazerQuadFX) | Accessible stereo multi-effects processor with ladder/multimode filters, overdrive, chorus, ping-pong delay, and reverb, with envelopes, LFOs, and assignable CV for RackAccess. |
+| `FutureLights` | [warrior-audio-labs/FutureLights](https://github.com/warrior-audio-labs/FutureLights) | Accessible sixteen-layer matrix-loop sequencer with score, random, draw, bounce, push, and solo performance modes over sixteen switchable blocks, for RackAccess. |
+| `ChipDreamSynth` | [warrior-audio-labs/ChipDreamSynth](https://github.com/warrior-audio-labs/ChipDreamSynth) | Accessible four-channel pocket sound hardware synthesizer with pulse, wave, and noise channels for RackAccess. |
+| `ChipDreamGroove` | [warrior-audio-labs/ChipDreamGroove](https://github.com/warrior-audio-labs/ChipDreamGroove) | Accessible LSDJ-style instrument module with Pulse, Wave, and Noise instruments, drawn wave bank, and synth generator for RackAccess. |
+| `ChipDreamSeq` | [warrior-audio-labs/ChipDreamSeq](https://github.com/warrior-audio-labs/ChipDreamSeq) | Accessible LSDJ-style chain and phrase tracker sequencer with tables, grooves, and commands for RackAccess. |
+| `TropicTransformD` | [warrior-audio-labs/TropicTransformD](https://github.com/warrior-audio-labs/TropicTransformD) | Accessible real-time generative drum gate transformer with eight parts. |
+| `TropicTransformM` | [warrior-audio-labs/TropicTransformM](https://github.com/warrior-audio-labs/TropicTransformM) | Accessible real-time generative melody and bass transformer with eight parts. |
+| `TropicLoop` | [warrior-audio-labs/TropicLoop](https://github.com/warrior-audio-labs/TropicLoop) | Accessible note-event recorder, looper and transformer — captures sequencer CV/gate and MIDI performances into an 8-bar buffer and evolves them with transforms. |
+| `WarriorAudioSamplers` | [warrior-audio-labs/WarriorAudioSamplers](https://github.com/warrior-audio-labs/WarriorAudioSamplers) | 8-slot drum sampler with per-slot triggers, pitch, and outputs. |
+| `MantraRack` | [warrior-audio-labs/MantraRack](https://github.com/warrior-audio-labs/MantraRack) | Connects this rack to Mantra for describing and controlling modules by voice. |
+| `SessionSwitch` | [warrior-audio-labs/SessionSwitch](https://github.com/warrior-audio-labs/SessionSwitch) | Accessible compact scene switcher: eight group pass-throughs switched by scenes with follow actions. |
+| `GrooveTime` | [warrior-audio-labs/GrooveTime](https://github.com/warrior-audio-labs/GrooveTime) | Accessible BPM clock with three outputs, assignable rates, and groove templates. |
+
 ## For VoiceOver reviewers
 
 Each plugin’s bundled README is the user-facing guide written for blind
