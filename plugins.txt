@@ -67,5 +67,6 @@ TropicLoop
 WarriorAudioSamplers
 MantraRack
 SessionSwitch
+SessionSeq
 
 GrooveTime
