@@ -68,6 +68,7 @@ WarriorAudioSamplers
 MantraRack
 SessionSwitch
 SessionSeq
+SessionLights
 
 GrooveTime
 UltraBounce
