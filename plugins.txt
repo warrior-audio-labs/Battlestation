@@ -8,6 +8,7 @@ Quant8
 ClockStep
 EasyCords
 SampleJockey
+SatinDress
 SuperColour
 TropicStep
 TropicRaine
