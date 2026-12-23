@@ -8,6 +8,7 @@ Quant8
 ClockStep
 EasyCords
 SampleJockey
+PrePlay
 SatinDress
 SuperColour
 TropicStep
@@ -44,6 +45,7 @@ SessionMod
 ColliderSynth
 fd16
 map23
+SaveRackAccess
 TrackerSeq
 Warrmmie
 EffectsMission
@@ -58,6 +60,7 @@ QuadVCO
 CovertAsset
 AmazerQuad
 AmazerQuadFX
+AtomicRedux
 FutureLights
 ChipDreamSynth
 ChipDreamGroove
